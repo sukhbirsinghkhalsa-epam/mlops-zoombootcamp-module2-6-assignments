@@ -1,0 +1,12 @@
+prefect
+tqdm
+joblib
+pyarrow
+psycopg
+psycopg_binary
+evidently
+pandas==2.2.3
+numpy
+scikit-learn
+jupyter
+matplotlib
